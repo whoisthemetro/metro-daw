@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metro DAW for Mac</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #121214; color: #e8e6e3; font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 56px 24px 80px; }
+  h1 { font-size: 34px; margin: 0 0 4px; letter-spacing: -0.02em; }
+  .sub { color: #9a978f; margin: 0 0 32px; }
+  .get { display: inline-block; background: #e8e6e3; color: #121214; text-decoration: none; font-weight: 600;
+         padding: 14px 26px; border-radius: 10px; font-size: 17px; }
+  .get:hover { background: #fff; }
+  .ver { color: #9a978f; font-size: 14px; margin: 12px 0 0; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em; color: #9a978f; margin: 44px 0 10px; }
+  ol, ul { padding-left: 22px; margin: 0; }
+  li { margin: 6px 0; }
+  .notes { background: #1c1c20; border-radius: 10px; padding: 14px 18px; white-space: pre-wrap; }
+  a { color: #e8e6e3; }
+  footer { margin-top: 56px; color: #6f6c66; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Metro DAW</h1>
+  <p class="sub">A recording app made for one studio. Early test build.</p>
+
+  <a class="get" href="https://github.com/whoisthemetro/metro-daw/releases/latest/download/Metro-DAW.zip">Download for Mac</a>
+  <p class="ver" id="ver">&nbsp;</p>
+
+  <h2>What you need</h2>
+  <ul>
+    <li>A Mac with Apple silicon (M1 or later). It won't run on an Intel Mac.</li>
+    <li>macOS 13 or later.</li>
+    <li>Any audio interface, or the Mac's built-in mic to try it out.</li>
+  </ul>
+
+  <h2>How to open it</h2>
+  <ol>
+    <li>Double-click the downloaded zip to unzip it, and drag Metro DAW into Applications.</li>
+    <li>Double-click it. The first time, macOS refuses and says it can't verify the app. That's expected: it isn't from the App Store.</li>
+    <li>Open System Settings &gt; Privacy &amp; Security, scroll down, and click Open Anyway next to Metro DAW. Confirm with your password.</li>
+    <li>Open it again. When it asks to use the microphone, click Allow.</li>
+  </ol>
+  <p>You only do steps 2 and 3 once. After that the app updates itself: when a new version is out, an Update button shows in the top bar.</p>
+
+  <h2>What's new</h2>
+  <div class="notes" id="notes">&nbsp;</div>
+
+  <footer>
+    Metro DAW is built on JUCE and Tracktion Engine (AGPL / GPL). The source for each version is on the
+    <a href="https://github.com/whoisthemetro/metro-daw/releases">releases page</a>, beside the app.
+  </footer>
+</main>
+<script>
+  fetch("update.json", { cache: "no-store" }).then(r => r.json()).then(u => {
+    document.getElementById("ver").textContent = "Version " + u.version;
+    document.getElementById("notes").textContent = u.notes || "";
+  }).catch(() => {});
+</script>
+</body>
+</html>
