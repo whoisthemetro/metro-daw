@@ -1,7 +1,7 @@
 {
-  "version": "0.38.1",
-  "file": "https://github.com/whoisthemetro/metro-daw/releases/download/v0.38.1/Metro-DAW.zip",
-  "size": 12929514,
-  "signature": "MEQCIAPHUH1R9Ii863Eu/mdCAz197cNUd2oot/Phwwh8A/8vAiBEoVQISETGJIbYu4ZYbKQW2d9M9/1EFnVxULTFgwFUGQ==",
-  "notes": "Updates now come from GitHub. New: EQ bands take their shape from where you double-click (high-pass, low shelf, bells, high shelf, low-pass), spectrum behind the EQ, undo in the console, copy/paste/reset EQ, and alternative mixes A, B, C."
+  "version": "0.39.0",
+  "file": "https://github.com/whoisthemetro/metro-daw/releases/download/v0.39.0/Metro-DAW.zip",
+  "size": 12967926,
+  "signature": "MEUCIQC5noMXliClncLGnXA3rVWElCadVXZPhjWlbLAIsjkmTAIgEhXIoAXIVaPAoBPZJ8/LW76OGp4V6Qq3b1PeBjQx0GI=",
+  "notes": "Arrange: Strip Silence (Cmd-U) takes the quiet out of vocals and keeps the breaths; D fades in, G fades out, F picks fade lengths; drag a piece's edge to bring audio back. Updates come from whoisthemetro.com again."
 }
