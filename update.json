@@ -1,7 +1,7 @@
 {
-  "version": "0.40.0",
-  "file": "https://github.com/whoisthemetro/metro-daw/releases/download/v0.40.0/Metro-DAW.zip",
-  "size": 13004441,
-  "signature": "MEYCIQDs2YceDBqBSvSHRZVYsWG6zpXhVC/ooH/VzgsPXvqTcQIhAOe6mKTgcCXdg1fJ5+JJYJ7dCpnbcCzjg66sqNz7llG+",
-  "notes": "Mix by section: switch on By section in the top bar and changes stay with the part of the song you're in; numpad Enter drops a marker. Command-click EQ, compressor, Gate, Trig, Punch or a send to hear without it. Shift-click picks a run of channels, mute and solo follow the pick, groups get an In trim, sends follow the group fader. Gate, Trig and Punch only on drums; Tape and Clip are gone. The loop stays with the song, headphone cues can be hidden or removed. Reference now docks in the console beside the EQ (Float to pop it out). Recordings and exports are 32-bit float."
+  "version": "0.41.0",
+  "file": "https://github.com/whoisthemetro/metro-daw/releases/download/v0.41.0/Metro-DAW.zip",
+  "size": 13009911,
+  "signature": "MEUCIQC5Z6cGnyOhbYQCNgvS0rPOgt0ohl+JNYqcOBfhMVUeWgIgcWaqQGd0RlsZX5BTtFq2iZTkVB7bS8dqpJoD0iQZ9lc=",
+  "notes": "Undo works everywhere now: Cmd-Z takes back your last change wherever you made it (console, Arrange, a take, SEQ), from any screen, and the phone's Undo and Redo are the same. Mixing by section, an undo goes back into the section it was made in. Arrange has M and S on each track, the console's own mute and solo."
 }
