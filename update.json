@@ -1,7 +1,7 @@
 {
-  "version": "0.39.0",
-  "file": "https://github.com/whoisthemetro/metro-daw/releases/download/v0.39.0/Metro-DAW.zip",
-  "size": 12967926,
-  "signature": "MEUCIQC5noMXliClncLGnXA3rVWElCadVXZPhjWlbLAIsjkmTAIgEhXIoAXIVaPAoBPZJ8/LW76OGp4V6Qq3b1PeBjQx0GI=",
-  "notes": "Arrange: Strip Silence (Cmd-U) takes the quiet out of vocals and keeps the breaths; D fades in, G fades out, F picks fade lengths; drag a piece's edge to bring audio back. Updates come from whoisthemetro.com again."
+  "version": "0.40.0",
+  "file": "https://github.com/whoisthemetro/metro-daw/releases/download/v0.40.0/Metro-DAW.zip",
+  "size": 13004441,
+  "signature": "MEYCIQDs2YceDBqBSvSHRZVYsWG6zpXhVC/ooH/VzgsPXvqTcQIhAOe6mKTgcCXdg1fJ5+JJYJ7dCpnbcCzjg66sqNz7llG+",
+  "notes": "Mix by section: switch on By section in the top bar and changes stay with the part of the song you're in; numpad Enter drops a marker. Command-click EQ, compressor, Gate, Trig, Punch or a send to hear without it. Shift-click picks a run of channels, mute and solo follow the pick, groups get an In trim, sends follow the group fader. Gate, Trig and Punch only on drums; Tape and Clip are gone. The loop stays with the song, headphone cues can be hidden or removed. Reference now docks in the console beside the EQ (Float to pop it out). Recordings and exports are 32-bit float."
 }
